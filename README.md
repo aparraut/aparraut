@@ -50,7 +50,7 @@ My professional QA portfolio showcasing automation projects, documentation, case
 ---
 
 ## 📫 Contact
-- **LinkedIn:** https://www.linkedin.com/in/adalbertoparra/  
+- **LinkedIn:** https://www.linkedin.com/in/adalberto-parra/  
 - **Portfolio:** https://testmindlab.com/  
 - **Email:** (hidden for privacy on GitHub)
 
